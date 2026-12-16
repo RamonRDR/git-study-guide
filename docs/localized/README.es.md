@@ -19,9 +19,10 @@
 <p align="center">
   <a href="https://github.com/RamonRDR/python-study-guide/blob/main/docs/localized/README.es.md"><img src="../../docs/assets/learning-hub/study-python-es.svg" alt="Estudia Python" width="207" height="34" /></a>
   <a href="README.es.md" title="Guía actual"><img src="../../docs/assets/learning-hub/study-git-es.svg" alt="Estudia Git (Guía actual)" width="207" height="34" /></a>
+  <a href="https://github.com/RamonRDR/sql-study-guide/blob/main/docs/localized/README.es.md"><img src="../../docs/assets/learning-hub/study-sql-es.svg" alt="Estudia SQL" width="207" height="34" /></a>
   <br/><sub>Guía actual: Git</sub>
 </p>
-<p align="center"><a href="../specs/project-foundation/related-guides.es.md">Temas de estudio relacionados: Git y Python</a></p>
+<p align="center"><a href="../specs/project-foundation/related-guides.es.md">Temas de estudio relacionados: Git, Python y SQL</a></p>
 <!-- learning-hub:end -->
 
 <p align="center"><sub>Creado y mantenido por Ramon Rodriguez</sub></p>
