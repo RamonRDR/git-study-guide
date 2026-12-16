@@ -26,6 +26,17 @@ Los pares de temas reflejan el mapa de Python publicado en el PR #121. En futura
 
 [Mapa de integración en Python](https://github.com/RamonRDR/python-study-guide/blob/ad560188ef074fd028f68580c76060ef00b19fb6/docs/specs/learning-hub-foundation/related-guides.es.md)
 
+SQL Study Guide v1.0.0 publicado. Estas referencias opcionales conectan temas publicados de Git v1.0.0 con contenido SQL. Todas las guías siguen siendo independientes; se preservan lecciones congeladas, manifiestos y etiquetas.
+
+| Tema | Origen Git (v1.0.0) | Complemento SQL (v1.0.0) |
+| --- | --- | --- |
+| Versionar cambios de esquema | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/fundamentals/01-version-control/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/projects/schema-migration-refactoring/README.es.md) |
+| Unidades atómicas de cambio | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/02-status-add-commit/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m07/transactions/README.es.md) |
+| Recuperación y copias de seguridad | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/history-and-recovery/01-recovery-safety/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m10/backup-restore/README.es.md) |
+| Mantener credenciales fuera del historial | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/05-ignore-and-review/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m10/connection-secrets/README.es.md) |
+| Revisar cambios en consultas | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/github/04-pull-requests-and-review/README.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m09/execution-plans/README.es.md) |
+| Contratos de integración independientes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.es.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
+
 ## Documentos relacionados
 
 - [Contrato de integración](integration-contract.es.md)

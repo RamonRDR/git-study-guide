@@ -26,6 +26,17 @@ The topic pairs mirror the Python-side map published in PR #121. For future upda
 
 [Python-side map](https://github.com/RamonRDR/python-study-guide/blob/ad560188ef074fd028f68580c76060ef00b19fb6/docs/specs/learning-hub-foundation/related-guides.md)
 
+SQL Study Guide v1.0.0 is published. These optional references connect published Git v1.0.0 topics to SQL content. All guides remain independently usable; frozen lessons, manifests and tags are preserved.
+
+| Topic | Git source (v1.0.0) | SQL complement (v1.0.0) |
+| --- | --- | --- |
+| Versioning schema changes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/fundamentals/01-version-control/README.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/projects/schema-migration-refactoring/README.md) |
+| Atomic units of change | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/02-status-add-commit/README.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m07/transactions/README.md) |
+| Recovery and backups | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/history-and-recovery/01-recovery-safety/README.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m10/backup-restore/README.md) |
+| Keeping credentials out of history | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/05-ignore-and-review/README.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m10/connection-secrets/README.md) |
+| Reviewing query changes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/github/04-pull-requests-and-review/README.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m09/execution-plans/README.md) |
+| Independent integration contracts | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.md) |
+
 ## Related documents
 
 - [Integration contract](integration-contract.md)
