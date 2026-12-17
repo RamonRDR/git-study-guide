@@ -37,6 +37,19 @@ SQL Study Guide v1.0.0 publicado. Estas referências opcionais conectam temas pu
 | Revisar mudanças em consultas | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/github/04-pull-requests-and-review/README.pt-BR.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/modules/m09/execution-plans/README.pt-BR.md) |
 | Contratos de integração independentes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.pt-BR.md) | [SQL](https://github.com/RamonRDR/sql-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.pt-BR.md) |
 
+Terminal & CLI Study Guide v1.0.0 publicado. Estas referências opcionais conectam temas publicados do Git v1.0.0 ao conteúdo do Terminal. Todos os guias permanecem independentes; aulas congeladas, manifestos e tags são preservados.
+
+| Tema | Origem Git (v1.0.0) | Complemento Terminal (v1.0.0) |
+| --- | --- | --- |
+| Terminal e ajuda | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/getting-started/02-terminal-and-help/README.pt-BR.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m00/help-discovery/README.pt-BR.md) |
+| Git na linha de comando | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/getting-started/01-install-git/README.pt-BR.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m06/git-cli-context/README.pt-BR.md) |
+| Mover e remover arquivos com segurança | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/04-move-and-remove/README.pt-BR.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m01/delete-safely/README.pt-BR.md) |
+| Manter segredos fora do histórico | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/basic-commands/05-ignore-and-review/README.pt-BR.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m03/shell-history/README.pt-BR.md) |
+| Verificações automatizadas | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/03-github-actions/README.pt-BR.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m05/portable-automation/README.pt-BR.md) |
+| Ambientes de execução reproduzíveis | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/05-runners-and-execution-environments/README.pt-BR.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m06/reproducibility/README.pt-BR.md) |
+| Variáveis de ambiente e segredos | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/08-environments-variables-and-secrets/README.pt-BR.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m03/environment/README.pt-BR.md) |
+| Contratos de integração independentes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.pt-BR.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.pt-BR.md) |
+
 ## Documentos relacionados
 
 - [Contrato de integração](integration-contract.pt-BR.md)
