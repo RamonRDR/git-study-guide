@@ -21,9 +21,11 @@
   <a href="README.pt-BR.md" title="Guia atual"><img src="../../docs/assets/learning-hub/study-git-pt-br.svg" alt="Estude Git (Guia atual)" width="207" height="34" /></a>
   <a href="https://github.com/RamonRDR/sql-study-guide/blob/main/docs/localized/README.pt-BR.md"><img src="../../docs/assets/learning-hub/study-sql-pt-br.svg" alt="Estude SQL" width="207" height="34" /></a>
   <a href="https://github.com/RamonRDR/terminal-cli-study-guide/blob/main/docs/localized/README.pt-BR.md"><img src="../../docs/assets/learning-hub/study-terminal-pt-br.svg" alt="Estude Terminal" width="207" height="34" /></a>
+  <a href="https://github.com/RamonRDR/http-api-study-guide/blob/main/docs/localized/README.pt-BR.md"><img src="../../docs/assets/learning-hub/study-http-api-pt-br.svg" alt="Estude HTTP &amp; API" width="207" height="34" /></a>
+  <a href="https://github.com/RamonRDR/fastapi-study-guide/blob/main/docs/localized/README.pt-BR.md"><img src="../../docs/assets/learning-hub/study-fastapi-pt-br.svg" alt="Estude FastAPI" width="207" height="34" /></a>
   <br/><sub>Guia atual: Git</sub>
 </p>
-<p align="center"><a href="../specs/project-foundation/related-guides.pt-BR.md">Temas de estudo relacionados: Git, Python, SQL e Terminal</a></p>
+<p align="center"><a href="../specs/project-foundation/related-guides.pt-BR.md">Temas de estudo relacionados: Git, Python, SQL, Terminal, HTTP &amp; API e FastAPI</a></p>
 <!-- learning-hub:end -->
 
 <p align="center"><sub>Criado e mantido por Ramon Rodriguez</sub></p>
