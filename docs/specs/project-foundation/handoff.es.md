@@ -6,7 +6,7 @@ Esta entrega distingue la revisión inmutable de contenido de la revisión de pr
 
 ## Contenido y procedencia
 
-- [Content revision 03c30438a5490d6c8f9b22dbf457a644658e042f](https://github.com/RamonRDR/git-study-guide/commit/03c30438a5490d6c8f9b22dbf457a644658e042f)
+- [Content revision e2e230bc86b6ccb84db938b331a110cdf164c4d1](https://github.com/RamonRDR/git-study-guide/commit/e2e230bc86b6ccb84db938b331a110cdf164c4d1)
 - [Main CI](https://github.com/RamonRDR/git-study-guide/actions/runs/46061260750) · [Manual CI](https://github.com/RamonRDR/git-study-guide/actions/runs/46062482507)
 - [Manifest](../../../curriculum/manifest.json) · [Contract](integration-contract.es.md) · [Reference consumer](../../../scripts/learning_hub_consumer.py)
 - [ADR 0006](../../adr/0006-browser-playground.md)
@@ -14,7 +14,7 @@ Esta entrega distingue la revisión inmutable de contenido de la revisión de pr
 ```json
 {
   "guide_id": "git-study-guide",
-  "revision": "03c30438a5490d6c8f9b22dbf457a644658e042f",
+  "revision": "e2e230bc86b6ccb84db938b331a110cdf164c4d1",
   "manifest_version": "1.0.0",
   "assessment_version": 1,
   "command_catalog_version": 1

@@ -50,6 +50,28 @@ Terminal & CLI Study Guide v1.0.0 publicado. Estas referencias opcionales conect
 | Variables de entorno y secretos | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/08-environments-variables-and-secrets/README.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/modules/m03/environment/README.es.md) |
 | Contratos de integración independientes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.es.md) | [Terminal](https://github.com/RamonRDR/terminal-cli-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
 
+HTTP & API Study Guide v1.0.0 publicado. Estas referencias opcionales conectan temas publicados de Git v1.0.0 con contenido de HTTP & API. Todas las guías siguen siendo independientes; se preservan lecciones congeladas, manifiestos y etiquetas.
+
+| Tema | Origen Git (v1.0.0) | Complemento HTTP & API (v1.0.0) |
+| --- | --- | --- |
+| Versiones y compatibilidad | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/07-semantic-versioning/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m04/versioning/README.es.md) |
+| Tokens de acceso en HTTPS | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/security/03-https-and-access-tokens/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m05/bearer-tokens/README.es.md) |
+| Mínimo privilegio y riesgos de acceso | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/security/06-permissions-and-least-privilege/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m05/api-security-risks/README.es.md) |
+| Revisar un cambio de contrato | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/08-code-review/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/projects/api-review-versioning/README.es.md) |
+| Verificaciones de contrato en un pipeline | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/09-quality-gates-and-troubleshooting/README.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/modules/m07/contract-testing/README.es.md) |
+| Contratos de integración independientes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.es.md) | [HTTP & API](https://github.com/RamonRDR/http-api-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
+
+FastAPI Study Guide v1.0.0 publicado. Estas referencias opcionales conectan temas publicados de Git v1.0.0 con contenido de FastAPI. Todas las guías siguen siendo independientes; se preservan lecciones congeladas, manifiestos y etiquetas.
+
+| Tema | Origen Git (v1.0.0) | Complemento FastAPI (v1.0.0) |
+| --- | --- | --- |
+| Mantener secretos fuera del historial | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/security/05-secrets-and-disclosure-prevention/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m06/secrets-and-hardening/README.es.md) |
+| Variables de entorno y configuración | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/08-environments-variables-and-secrets/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m03/settings/README.es.md) |
+| Pruebas automatizadas | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/03-github-actions/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m07/testing-strategy/README.es.md) |
+| Versiones y compatibilidad | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/07-semantic-versioning/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m09/versioning-strategies/README.es.md) |
+| Revisar un cambio de contrato | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/github/04-pull-requests-and-review/README.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m09/contract-review/README.es.md) |
+| Contratos de integración independientes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.es.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.es.md) |
+
 ## Documentos relacionados
 
 - [Contrato de integración](integration-contract.es.md)
