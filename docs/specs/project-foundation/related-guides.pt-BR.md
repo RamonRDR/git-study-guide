@@ -72,6 +72,17 @@ FastAPI Study Guide v1.0.0 publicado. Estas referências opcionais conectam tema
 | Revisar uma mudança de contrato | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/github/04-pull-requests-and-review/README.pt-BR.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m09/contract-review/README.pt-BR.md) |
 | Contratos de integração independentes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.pt-BR.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.pt-BR.md) |
 
+Software Testing Study Guide v1.0.0 publicado. Estas referências opcionais conectam temas publicados do Git v1.0.0 ao conteúdo de Software Testing. Todos os guias permanecem independentes; aulas congeladas, manifestos e tags são preservados.
+
+| Tema | Origem Git (v1.0.0) | Complemento Software Testing (v1.0.0) |
+| --- | --- | --- |
+| Achar o commit que quebrou um teste | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/advanced-git/01-bisect/README.pt-BR.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m06/bisecting-history/README.pt-BR.md) |
+| Desenvolvimento guiado por testes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/10-test-driven-development/README.pt-BR.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m08/tdd-cycle/README.pt-BR.md) |
+| Testes no CI | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/03-github-actions/README.pt-BR.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m08/suite-in-ci/README.pt-BR.md) |
+| Critérios de qualidade e saúde da suíte | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/09-quality-gates-and-troubleshooting/README.pt-BR.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m07/suite-health/README.pt-BR.md) |
+| Revisar testes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/08-code-review/README.pt-BR.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m08/reviewing-tests/README.pt-BR.md) |
+| Contratos de integração independentes | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.pt-BR.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/docs/adr/0007-integration-contract.pt-BR.md) |
+
 ## Documentos relacionados
 
 - [Contrato de integração](integration-contract.pt-BR.md)

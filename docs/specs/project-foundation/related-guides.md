@@ -72,6 +72,17 @@ FastAPI Study Guide v1.0.0 is published. These optional references connect publi
 | Reviewing a contract change | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/github/04-pull-requests-and-review/README.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/modules/m09/contract-review/README.md) |
 | Independent integration contracts | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.md) | [FastAPI](https://github.com/RamonRDR/fastapi-study-guide/blob/v1.0.0/docs/specs/learning-hub-foundation/integration-contract.md) |
 
+Software Testing Study Guide v1.0.0 is published. These optional references connect published Git v1.0.0 topics to Software Testing content. All guides remain independently usable; frozen lessons, manifests and tags are preserved.
+
+| Topic | Git source (v1.0.0) | Software Testing complement (v1.0.0) |
+| --- | --- | --- |
+| Finding the commit that broke a test | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/advanced-git/01-bisect/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m06/bisecting-history/README.md) |
+| Test-driven development | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/10-test-driven-development/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m08/tdd-cycle/README.md) |
+| Tests in CI | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/03-github-actions/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m08/suite-in-ci/README.md) |
+| Quality gates and suite health | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/ci-cd/09-quality-gates-and-troubleshooting/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m07/suite-health/README.md) |
+| Reviewing tests | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/professional-workflows/08-code-review/README.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/modules/m08/reviewing-tests/README.md) |
+| Independent integration contracts | [Git](https://github.com/RamonRDR/git-study-guide/blob/v1.0.0/docs/specs/project-foundation/integration-contract.md) | [Software Testing](https://github.com/RamonRDR/software-testing-study-guide/blob/v1.0.0/docs/adr/0007-integration-contract.md) |
+
 ## Related documents
 
 - [Integration contract](integration-contract.md)
